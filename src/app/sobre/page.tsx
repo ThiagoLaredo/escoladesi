@@ -1,75 +1,113 @@
-import { Globe } from "lucide-react";
-import Image from "next/image";
-import Link from "next/link";
-import { FaInstagram, FaLinkedinIn } from "react-icons/fa6";
-import MobileMenu from "../mobile-menu";
-import SiteFooter from "../site-footer";
-import TimelineCarousel, { type TimelineItem } from "../timeline-carousel";
-import TeamCarousel from "../team-carousel";
-import { getTeamMembers, type TeamMember, type TeamLink } from "../../lib/contentful";
+import V2StaticPage from "../v2-static-page";
 
-const timeline: TimelineItem[] = [
-  { year: "2001", title: "o começo", text: "início do trabalho com autoexpressão e construção de narrativas através da moda." },
-  { year: "2003", title: "oficina de estilo", text: "criação e direção da Oficina de Estilo, empresa pioneira em consultoria de imagem no Brasil, com mais de 300 clientes individuais atendidos entre 2003 e 2017." },
-  { year: "2006—2017", title: "uma conversa que cresce", text: "mais de 300.000 mulheres alcançadas por newsletter, blog, YouTube, Instagram e Twitter." },
-  { year: "2007", title: "primeira cobertura", text: "participação no projeto de primeira cobertura oficial de blogs numa SPFW." },
-  { year: "2009", title: "personal shopper", text: "implementação do primeiro serviço de personal shoppers do país, no Shopping Cidade Jardim, em São Paulo." },
-  { year: "2010—2013", title: "a internet na palma", text: "smartphones chegam em massa ao Brasil e mudam a forma como todo mundo acessa a internet." },
-  { year: "2013", title: "vista quem você é", text: "publicação do primeiro livro." },
-  { year: "2014—2017", title: "mais quatro livros", text: "publicação de Como construir um guarda-roupa inteligente, Substitua consumo por autoestima e O guia das doações." },
-  { year: "2015—2017", title: "cooperativa_ODE", text: "idealização e condução de um espaço colaborativo com mais de 150 personal stylists, compartilhando ideias, processos e experiências para um aperfeiçoamento coletivo contínuo." },
-  { year: "2013—2017", title: "formação em movimento", text: "mais de 400 consultoras de imagem formadas com metodologia autoral, além de palestras e treinamentos para SENAI, Luxottica, Johnson & Johnson, Danone, Oi, Novartis, Senac e mais." },
-  { year: "2018", title: "identidade & presença online", text: "início das turmas com foco em autoconhecimento, planejamento e expressão autêntica." },
-  { year: "2018", title: "uma prática compartilhada", text: "mais de 80 turmas e 300 participantes experimentando práticas, técnicas e estratégias de comunicação pessoal." },
-  { year: "2021", title: "ante_sala", text: "criação da comunidade: um espaço de conexões e potenciais colaborações com mais de 300 integrantes, curadoria de conteúdos e encontros mensais." },
-  { year: "2023", title: "gente > internet", text: "lançamento do livro na Flip — Festa Literária Internacional de Paraty, abrindo o eixo de pensamento que hoje fundamenta a Escola de Si." },
-  { year: "2025", title: "escola de si", text: "idealização e construção da escola, com consolidação da metodologia como campo de pesquisa viva sobre comunicação, identidade e trabalho." },
-];
+const mainHtml = `<main id="conteudo">
 
-export default async function SobrePage() {
-  const team = await getTeamMembers();
+    <section class="page-hero bg-sand">
+      <div class="wrap split">
+        <div>
+          <p class="label"><span class="us" aria-hidden="true">_</span>sobre a escola</p>
+          <h1 class="h1">saber de si pra falar de si</h1>
+          <p class="lead">uma escola de autoconhecimento pra comunicação pessoal!</p>
+        </div>
+        <figure class="photo photo--portrait"><img src="/paginas/img/fefe-retrato.jpg" alt="fefe resende, fundadora da escola de si" width="1200" height="1500" fetchpriority="high"></figure>
+      </div>
+    </section>
 
-  return (
-    <main className="sobre-page">
-      <header className="topbar">
-        <Link className="wordmark" href="/" aria-label="Escoladesi - início">
-          <Image src="/logo-escola-de-si-1.png" alt="Escoladesi" width={872} height={148} priority />
-        </Link>
-        <nav aria-label="Navegação principal">
-          <Link href="/">home</Link><Link aria-current="page" href="/sobre">sobre</Link><Link href="/#agenda">agenda</Link><Link href="/#pesquisa">pesquisa</Link><Link href="/sob-medida">sob medida</Link><Link href="/metodologia">metodologia</Link><Link href="/news">news</Link>
-        </nav>
-        <Link className="menu-link" href="/#contato">contato</Link>
-        <MobileMenu activeLabel="sobre" />
-      </header>
-
-      <section className="sobre-hero" aria-labelledby="sobre-title">
-        <div className="sobre-intro-content">
-          <h1 id="sobre-title">saber de si pra falar de si, de dentro pra fora </h1>
-          <p className="sobre-intro">a escola de si parte da <strong>identidade</strong> como essência, estrutura <strong>ferramentas</strong> pra ação e fortalece <strong>relacionamentos</strong> significativos e tem a <strong>prática</strong> como caminho de aprendizagem; <strong>tudo com o olhar humano, criativo e cuidadoso</strong> de quem vive o que ensina e ensina o que vive.</p>
-          <div className="sobre-cards">
-            <article className="sobre-card blue"><h2>saber de si_</h2><p>é investigar identidade: quem somos, qual o tom do texto que nos traduz, nossa imagem, linguagem visual e os temas sobre os quais queremos conversar.</p></article>
-            <article className="sobre-card peach"><h2>conhecer as ferramentas_</h2><p>é aprender, e também questionar, as metodologias, formatos e canais de comunicação pessoal que fazem sentido ocupar, entendendo potencialidades e delineando métricas de sucesso particulares e individuais.</p></article>
-            <article className="sobre-card yellow"><h2>falar de si_</h2><p>é praticar uma comunicação de gente pra gente, com escuta e atenção, nutrindo não só resultados, mas o sentimento de troca honesta que nos conecta a outras pessoas de forma real.</p></article>
+    <section class="section bg-white" id="proposta">
+      <div class="wrap">
+        <div class="head">
+          <p class="label" aria-hidden="true"><span class="us">_</span>proposta</p>
+          <h2 class="sr-only">a proposta</h2>
+        </div>
+        <div class="stack">
+          <div class="prose">
+            <p>comunicação como verbo, em movimento, e não como substantivo!</p>
+            <p>[a proposta da escola, nas palavras dela, em dois ou três parágrafos]</p>
           </div>
-          <p className="sobre-cycle">no centro de nossa metodologia há <strong>um ciclo contínuo de prática e consciência,</strong> mirando na consistência que só é possível quando substituímos o cansaço da performance pelo contentamento da autoexpressão autêntica.</p>
+          <p class="placeholder-note">falta o texto da proposta: o manifesto que hoje abre a página /quem/ (fefe)</p>
         </div>
-      </section>
-      <section className="team-gallery" aria-label="Equipe da Escoladesi">
-        <h2>quem somos</h2>
-        <TeamCarousel team={team} />
-      </section>
-      <section className="trajectory" aria-labelledby="trajectory-title">
-        <div className="trajectory-intro">
-          <h2 id="trajectory-title">trajetória</h2>
-          <p className="trajectory-lead">deslize pelos marcos que transformaram experiência em método, e método em uma escola viva.</p>
+      </div>
+    </section>
+
+    <section class="section bg-lilac" id="metodo">
+      <div class="wrap">
+        <div class="head">
+          <p class="label" aria-hidden="true"><span class="us">_</span>metodologia</p>
+          <h2 class="sr-only">o método</h2>
         </div>
-        <TimelineCarousel items={timeline} />
-      </section>
-      <section className="seasonal-banner" aria-label="Programação sazonal">
-        <h2>nossa programação é sazonal: <strong>um convite pra viver e aprender conforme o tempo e o ritmo da vida.</strong></h2>
-        <Link href="/#agenda">ver próximas atividades <span>↗</span></Link>
-      </section>
-      <SiteFooter />
-    </main>
-  );
+        <div class="stack">
+          <ol class="sessions" role="list">
+            <li><span class="n">encontro 1 · investigar</span><b>[o que a turma descobre]</b><span>[o que cada pessoa leva pra casa]</span></li>
+            <li><span class="n">encontro 2 · construir</span><b>[o que a turma monta]</b><span>[o que cada pessoa leva pra casa]</span></li>
+            <li><span class="n">encontro 3 · colocar no mundo</span><b>[o que vai pro ar]</b><span>[o plano pronto pra executar]</span></li>
+          </ol>
+          <p class="placeholder-note">falta o método nas palavras dela: os pilares que estão na página /metodologia/ (fefe)</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section bg-white" id="principios">
+      <div class="wrap">
+        <div class="head">
+          <p class="label" aria-hidden="true"><span class="us">_</span>princípios</p>
+          <h2 class="sr-only">princípios</h2>
+        </div>
+        <div class="stack">
+          <ul class="cards3" role="list">
+            <li class="card card--sand"><h3>fazer companhia &gt; fazer campanha</h3><p>[o que isso quer dizer, nas palavras dela]</p></li>
+            <li class="card card--sand"><h3>gente &gt; internet</h3><p>[o que isso quer dizer]</p></li>
+            <li class="card card--sand"><h3>comunidade &gt; audiência</h3><p>[o que isso quer dizer]</p></li>
+          </ul>
+          <p class="placeholder-note">faltam os princípios e o que cada um quer dizer; no exemplo, três frases dela (fefe)</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section bg-peach" id="trajetoria">
+      <div class="wrap">
+        <div class="head">
+          <p class="label" aria-hidden="true"><span class="us">_</span>trajetória</p>
+          <h2 class="sr-only">trajetória</h2>
+        </div>
+        <div class="stack">
+          <ol class="timeline">
+            <li><b>2001</b><span>[o começo]</span></li>
+            <li><b>xxxx</b><span>[um marco]</span></li>
+            <li><b>2023</b><span>gente &gt; internet</span></li>
+            <li><b>2025</b><span>[um marco]</span></li>
+          </ol>
+          <p class="placeholder-note">faltam os marcos da trajetória, que hoje estão no carrossel da página /quem/ (fefe)</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section bg-white" id="fefe">
+      <div class="wrap stack stack--block">
+        <h2 class="sr-only">fefe resende</h2>
+        <div class="teacher">
+          <div class="photo photo--square"><img src="/paginas/img/fefe-quadrado.jpg" alt="fefe resende" width="800" height="800" loading="lazy" decoding="async"></div>
+          <div>
+            <p class="label"><span class="us" aria-hidden="true">_</span>fundadora da escola de si</p>
+            <h3>fefe resende</h3>
+            <p>fefe resende trabalha há mais de 20 anos com identidade e autoexpressão. [o resto da apresentação, do jeito que está na página /quem/]</p>
+            <p><a class="link" href="https://www.linkedin.com/in/feferesende/" rel="noopener">+ linkedin</a> · <a class="link" href="https://www.instagram.com/feferesende/" rel="noopener">+ instagram</a></p>
+          </div>
+        </div>
+        <p class="placeholder-note">falta o resto da apresentação da fefe (fefe)</p>
+      </div>
+    </section>
+
+    <section class="section section--tight bg-lilac" id="comecar">
+      <div class="wrap band">
+        <div>
+          <h2 class="band-h">vem pra escola!</h2>
+        </div>
+        <a class="btn" href="/por-onde-comecar">por onde começar?</a>
+      </div>
+    </section>
+
+  </main>`;
+
+export default function SobrePage() {
+  return <V2StaticPage mainHtml={mainHtml} currentNav="sobre" />;
 }

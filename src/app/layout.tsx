@@ -1,16 +1,32 @@
 import type { Metadata } from "next";
-import { Fraunces, Sora } from "next/font/google";
+import { Sora } from "next/font/google";
+import Script from "next/script";
 import type { ReactNode } from "react";
-import "./globals.css";
 
-const sans = Sora({ variable: "--font-sans", subsets: ["latin"] });
-const display = Fraunces({ variable: "--font-display", subsets: ["latin"] });
+const sora = Sora({ subsets: ["latin"], weight: ["400", "500", "600", "700", "800"] });
+const designSystemCssHref = process.env.NODE_ENV === "development"
+  ? "/css/escola-de-si.css"
+  : "/css/escola-de-si.min.css";
 
 export const metadata: Metadata = {
-  title: "Escoladesi | Educacao que faz sentido",
-  description: "Uma escola de descobertas, escuta e aprendizagens vivas.",
+  title: "escola de si",
+  description: "pra quem faz um bom trabalho e trava na hora de falar disso",
+  icons: {
+    icon: "/brand/favicon.png",
+  },
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
-  return <html lang="pt-BR" className={`${sans.variable} ${display.variable}`}><body>{children}</body></html>;
+  return (
+    <html lang="pt-BR">
+      <head>
+        <link rel="stylesheet" href="/fontes/sora.css" />
+        <link rel="stylesheet" href={designSystemCssHref} />
+      </head>
+      <body className={sora.className}>
+        {children}
+        <Script src="/js/escola-de-si.js" strategy="afterInteractive" />
+      </body>
+    </html>
+  );
 }

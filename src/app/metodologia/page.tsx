@@ -1,21 +1,12 @@
-import Image from "next/image";
 import Link from "next/link";
-import MobileMenu from "../mobile-menu";
+import Script from "next/script";
 import SiteFooter from "../site-footer";
+import SiteHeader from "../site-header";
 
 export default function MetodologiaPage() {
   return (
     <main className="metodologia-page">
-      <header className="topbar">
-        <Link className="wordmark" href="/" aria-label="Escoladesi - início">
-          <Image src="/logo-escola-de-si-1.png" alt="Escoladesi" width={872} height={148} priority />
-        </Link>
-        <nav aria-label="Navegação principal">
-          <Link href="/">home</Link><Link href="/sobre">sobre</Link><Link href="/#agenda">agenda</Link><Link href="/#pesquisa">pesquisa</Link><Link href="/sob-medida">sob medida</Link><Link aria-current="page" href="/metodologia">metodologia</Link><Link href="/news">news</Link>
-        </nav>
-        <Link className="menu-link" href="/#contato">contato</Link>
-        <MobileMenu activeLabel="metodologia" />
-      </header>
+      <SiteHeader activeSection="metodologia" />
 
       <section className="metodologia-hero" aria-labelledby="metodologia-title">
         <div className="metodologia-hero-copy">
@@ -77,6 +68,7 @@ export default function MetodologiaPage() {
       </section>
 
       <SiteFooter />
+      <Script src="/js/escola-de-si.js" strategy="afterInteractive" />
     </main>
   );
 }

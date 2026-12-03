@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import MobileMenu from "../mobile-menu";
+import Script from "next/script";
 import SiteFooter from "../site-footer";
+import SiteHeader from "../site-header";
 import { getNewsArticles } from "../../lib/contentful";
 
 export const metadata: Metadata = {
@@ -26,16 +27,7 @@ export default async function NewsPage() {
 
   return (
     <main className="news-page">
-      <header className="topbar">
-        <Link className="wordmark" href="/" aria-label="Escoladesi - início">
-          <Image src="/logo-escola-de-si-1.png" alt="Escoladesi" width={872} height={148} priority />
-        </Link>
-        <nav aria-label="Navegação principal">
-          <Link href="/">home</Link><Link href="/sobre">sobre</Link><Link href="/#agenda">agenda</Link><Link href="/#pesquisa">pesquisa</Link><Link href="/sob-medida">sob medida</Link><Link href="/metodologia">metodologia</Link><Link aria-current="page" href="/news">news</Link>
-        </nav>
-        <Link className="menu-link" href="/#contato">contato</Link>
-        <MobileMenu activeLabel="news" />
-      </header>
+      <SiteHeader activeSection="news" />
 
       <section className="news-hero" aria-labelledby="news-title">
         <p>atualizações da escola</p>
@@ -74,6 +66,7 @@ export default async function NewsPage() {
       </section>
 
       <SiteFooter />
+      <Script src="/js/escola-de-si.js" strategy="afterInteractive" />
     </main>
   );
 }
