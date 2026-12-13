@@ -8,9 +8,9 @@ const mainHtml = `<main id="conteudo">
       <div class="wrap split">
         <div>
           <p class="label"><span class="us" aria-hidden="true">_</span>consultoria individual com fefe resende</p>
-          <h1 class="h1">seu jeito de dizer, seu jeito de vestir</h1>
+          <h1 class="h1">seu jeito de dizer, seu jeito de se posicionar</h1>
           <div class="stack">
-            <p class="lead">consultorias de imagem pessoal e de comunicação online pra aproximar como você se vê de como se apresenta e quer ser reconhecida;</p>
+            <p class="lead">consultoria de comunicação online & imagem pessoal pra aproximar como você se vê de como se apresenta e quer ser reconhecida;</p>
             <p>um trabalho feito a quatro mãos, a partir da sua vida, do seu trabalho e do que você precisa agora: do guarda-roupa aos textos e perfis, construímos juntas escolhas e soluções pra usar no dia a dia</p>
             <div class="ctas"><a class="btn" href="mailto:ei@feferesende.com.br">quero um papinho inicial, sem custo</a></div>
             <p class="proof"><b>fefe resende</b><span class="us" aria-hidden="true">_</span><span class="sr-only">, </span>mais de 20 anos em imagem e comunicação pessoal, 5 livros, mais de 400 consultoras de imagem formadas, mais de xxxx alunas de comunicação pessoa</p>

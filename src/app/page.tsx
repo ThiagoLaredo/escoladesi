@@ -151,7 +151,6 @@ function buildMainHtml(modulesMarkup: string, agendaMarkup: string, logosMarkup:
           <div class="ctas"><a class="btn" href="#capacitacao">conhecer a capacitação</a><a class="btn btn--ghost" href="/por-onde-comecar">por onde começar?</a></div>
           <p class="proof"><b>fefe resende</b><span class="us" aria-hidden="true">_</span><span class="sr-only">, </span>mais de 20 anos em imagem e comunicação pessoal, 5 livros, mais de 400 consultoras de imagem formadas, mais de xxxx alunas de comunicação pessoal.</p>
         </div>
-        <figure class="photo photo--portrait"><img src="/paginas/img/fefe-retrato.jpg" alt="fefe resende, fundadora da escola de si" width="1200" height="1500" fetchpriority="high"></figure>
       </div>
     </section>
 
@@ -208,14 +207,15 @@ function buildMainHtml(modulesMarkup: string, agendaMarkup: string, logosMarkup:
     <section class="section research" id="pesquisa">
       <div class="wrap">
         <p class="label"><span class="us" aria-hidden="true">_</span>pesquisa LIKE-SE</p>
-        <h2 class="mega">quando comunicar o próprio trabalho vira mais trabalho</h2>
-        <p class="lead">a escola de si investiga como a pressão contemporânea de comunicar o próprio trabalho na internet afeta nossa relação com a prática da autoexpressão, o desenvolvimento profissional e o bem-estar</p>
+        <h2 class="mega">comunicar o trabalho virou mais um trabalho;
+mas não comunicar também tem um custo</h2>
+        <p class="lead">a escola de si investiga como a pressão de comunicar o próprio trabalho na internet afeta o bem-estar e o desenvolvimento profissional. mais tempo online não garante menos exaustão; e só acompanhar também não livra do desgaste mental:</p>
         <ul class="findings" role="list">
-          <li class="finding"><b>84%</b><span>associam o sucesso profissional à imagem online</span></li>
-          <li class="finding"><b>75%</b><span>já desativaram as redes sociais ou tiveram muita vontade de fazer isso</span></li>
-          <li class="finding"><b>56%</b><span>passam mais de uma hora pensando numa publicação (ou desistem de publicar!)</span></li>
+          <li class="finding"><b>37%</b><span>de quem coloca ideias em circulação, publicando duas ou três vezes por semana, 
+relata pressão, desconforto, incômodo </span></li>
+          <li class="finding"><b>59%</b><span>de quem não publica nada em lugar algum, e só acompanha e reage à publicações, relata esse desgaste</span></li>
         </ul>
-        <p class="micro">*dados pr’além dos que existem sobre influenciadoras, que tem a internet como o próprio trabalho</p>
+        <p class="micro">*dados para além dos que existem sobre influenciadoras, que tem a internet como o próprio trabalho</p>
         <div class="research-close">
           <p>a pesquisa aponta necessidade de método e companhia, a escola propõe um caminho: fazer o trabalho circular e, enquanto isso, ganhar intimidade com as próprias ideias, confiança nas escolhas e cultivar relações pr’além das plataformas</p>
           <p><b>a boa notícia é que a gente não precisa comunicar mais, mas comunicar de um jeito que faça sentido pra quem a gente é, pro trabalho e pra vida!</b></p>
@@ -233,17 +233,17 @@ function buildMainHtml(modulesMarkup: string, agendaMarkup: string, logosMarkup:
         </div>
         <ul class="cards3" role="list">
           <li class="card">
-            <p class="tag">1h30<span class="us" aria-hidden="true">_</span><span class="sr-only">, </span>presencial ou online</p>
-            <h3>palestra de awareness</h3>
+            <p class="tag">2h<span class="us" aria-hidden="true">_</span><span class="sr-only">, </span>presencial ou online</p>
+            <h3>palestra</h3>
             <p>os dados da pesquisa e o método da escola numa conversa de abrir os olhos e sacudir: como a gente pode comunicar menos, mas melhor</p>
           </li>
           <li class="card">
-            <p class="tag">2 períodos de 4 horas<span class="us" aria-hidden="true">_</span><span class="sr-only">, </span>até 20 pessoas por turma</p>
+            <p class="tag">2 períodos de 4 horas<span class="us" aria-hidden="true">_</span><span class="sr-only">, </span>até 12 pessoas por turma</p>
             <h3>oficina</h3>
             <p>mão na massa com método: identidade, canais, relações e ritmo; aplicadas à realidade da equipe</p>
           </li>
           <li class="card">
-            <p class="tag">encontros semanais<span class="us" aria-hidden="true">_</span><span class="sr-only">, </span>8 a 16 semanas</p>
+            <p class="tag">encontros semanais<span class="us" aria-hidden="true">_</span><span class="sr-only">, </span>8 a 12 semanas</p>
             <h3>programa de capacitação</h3>
             <p>nosso carro-chefe adaptado ao contexto da empresa; com tarefas, acompanhamento e medição antes-e-depois</p>
           </li>
@@ -256,19 +256,14 @@ function buildMainHtml(modulesMarkup: string, agendaMarkup: string, logosMarkup:
     <section class="section flix" id="escolaflix">
       <div class="wrap">
         <div class="head">
-          <p class="label"><span class="us" aria-hidden="true">_</span>pra aprender e praticar no seu tempo</p>
-          <h2 class="flix-logo">escola<b>flix</b></h2>
-          <p class="lead">imagem, comunicação, bem-estar e planejamento: as aulas complementares da capacitação num streaming, com conteúdos novos a cada estação</p>
+          <p class="label"><span class="us" aria-hidden="true">_</span>ampliar repertório, se manter em movimento</p>
+          <h2 class="flix-logo">grupo de estudos</h2>
+          <p class="lead">todo mês um encontro aberto <3 com convidadas que a gente admira pelo jeito de comunicar, pra saber: como faz, o que tá experimentando, como dá conta; pra conhecer nosso jeito de pensar, trocar referências e se inspirar pro próprio trabalho</p>
+          <p class="lead"><b>um encontro ao vivo por mês + gravações disponíveis no youtube</b></p>
         </div>
-        <ul class="posters" role="list" data-trilho>
-          <li><a class="poster" href="/escolaflix#catalogo"><div class="art band-canais"><span>como não ser chata online</span></div><div class="meta">com fefe resende</div></a></li>
-          <li><a class="poster" href="/escolaflix#catalogo"><div class="art band-planejamento"><span>se vestir pra ser ouvida</span></div><div class="meta">com fefe resende</div></a></li>
-          <li><a class="poster" href="/escolaflix#catalogo"><div class="art band-relacoes"><span>IA como espelho, não como solução pronta</span></div><div class="meta">com [nome de quem dá a aula]</div></a></li>
-          <li><a class="poster" href="/escolaflix#catalogo"><div class="art band-apresentacao"><span>menos like, mais laço</span></div><div class="meta">com fefe resende</div></a></li>
-          <li><a class="poster" href="/escolaflix#catalogo"><div class="art band-planejamento"><span>roupa pra trabalhar no calorão</span></div><div class="meta">com fefe resende</div></a></li>
-          <li><a class="poster" href="/escolaflix#catalogo"><div class="art band-canais"><span>auto-percepção &amp; afinação do sistema nervoso</span></div><div class="meta">com [nome de quem dá a aula]</div></a></li>
-          <li><a class="poster" href="/escolaflix#catalogo"><div class="art band-relacoes"><span>planejamento pras 4 estações do ano</span></div><div class="meta">com fefe resende</div></a></li>
-        </ul>
+
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/videoseries?si=gdys9-0_IqyINyaz&amp;list=PLCEZDBiLR6Mo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <p>*quem vem ao vivo pode entrar na comunidade (link pro destaque no instagram que explica a comunidade), continuar a conversa no dia seguinte, seguir trocando experiências e percepções com gente interessada-interessante <3</p>
         <div class="ctas"><a class="btn" href="/confirmacao-lista">entrar na lista da próxima abertura</a><a class="btn btn--ghost" href="/escolaflix#catalogo">conhecer o catálogo</a></div>
       </div>
     </section>
@@ -291,11 +286,11 @@ function buildMainHtml(modulesMarkup: string, agendaMarkup: string, logosMarkup:
           </div>
           <div class="stack">
             <ul class="nums" role="list">
-              <li><b>20+</b><span>anos de trabalho</span></li>
-              <li><b>5</b><span>livros</span></li>
-              <li><b>400+</b><span>consultoras formadas</span></li>
-              <li><b>xx</b><span>turmas de capacitação</span></li>
-              <li><b>xxxx</b><span>leitoras na newsletter</span></li>
+              <li><b>24</b><span>anos de experiência prática  </span></li>
+              <li><b>5</b><span>livros nessa metodologia</span></li>
+              <li><b>400+</b><span>consultoras de imagem </br>formadas</span></li>
+              <li><b>18</b><span>turmas de capacitação - </br>quase 500 alunas</span></li>
+              <li><b>3000</b><span>leitoras na newsletter</span></li>
             </ul>
           </div>
         </div>
@@ -307,8 +302,8 @@ function buildMainHtml(modulesMarkup: string, agendaMarkup: string, logosMarkup:
         <div class="photo photo--portrait"><img src="/paginas/img/fefe-consultoria.jpg" alt="fefe resende numa consultoria individual" width="1200" height="1500" loading="lazy" decoding="async"></div>
         <div class="stack">
           <p class="label"><span class="us" aria-hidden="true">_</span>consultoria individual com fefe resende</p>
-          <h2 class="h2">seu jeito de dizer, seu jeito de vestir</h2>
-          <p>consultorias de imagem pessoal e de comunicação online pra aproximar como você se vê de como se apresenta e quer ser reconhecida;</p>
+          <h2 class="h2">seu jeito de dizer, seu jeito de se posicionar</h2>
+          <p>consultoria de comunicação online & imagem pessoal pra aproximar como você se vê de como se apresenta e quer ser reconhecida;</p>
           <p>um trabalho feito a quatro mãos, a partir da sua vida, do seu trabalho e do que você precisa agora: do guarda-roupa aos textos e perfis, construímos juntas escolhas e soluções pra usar no dia a dia</p>
           <a class="btn" href="/consultoria#escopos">conhecer escopos e valores</a>
         </div>

@@ -20,7 +20,7 @@ const mainHtml = `<main id="conteudo">
         </div>
         <div class="stack">
           <div class="prose">
-            <p>a escola de si investiga como a pressão contemporânea de comunicar o próprio trabalho na internet afeta nossa relação com a prática da autoexpressão, o desenvolvimento profissional e o bem-estar</p>
+            <p>a escola de si investiga como a pressão de comunicar o próprio trabalho na internet afeta o bem-estar e o desenvolvimento profissional. mais tempo online não garante menos exaustão; e só acompanhar também não livra do desgaste mental:</p>
             <p>[por que a pesquisa nasceu, nas palavras dela, em um ou dois parágrafos]</p>
           </div>
           <p class="placeholder-note">falta o texto da motivação (fefe)</p>
